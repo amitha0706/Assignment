@@ -1,0 +1,17 @@
+.venv
+.env
+.env.local
+.env.*.local
+__pycache__/
+*.py[cod]
+*.sqlite3
+node_modules/
+.build/
+.svelte-kit/
+.vercel/
+dist/
+.eslintcache
+.vscode/
+.idea/
+data/
+backend/storage/
